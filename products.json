@@ -1,0 +1,15 @@
+{
+ "products": [
+  {
+   "id": "p1797696321727",
+   "name": "Jackets",
+   "price": 2800,
+   "cat": "Jackets",
+   "d": "Made by original leather",
+   "img": ""
+  }
+ ],
+ "theme": "sage",
+ "lang": "ru",
+ "sale": 0
+}
